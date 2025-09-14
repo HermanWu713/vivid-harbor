@@ -55,3 +55,9 @@ security:
   _merge: deep
 sitemap:
   _merge: deep
+module:
+  imports:
+    - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-shortcodes
+    - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-plugin-netlify
+    - path: github.com/HugoBlox/hugo-blox-builder/modules/blox-tailwind
+
